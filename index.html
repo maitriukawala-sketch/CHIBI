@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>300+ Chibi Kids Coloring Prompts | The "Bold & Easy" AI Vault</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #F8F9FA;
+            color: #111111;
+            line-height: 1.6;
+            font-size: 24px;
+        }
+
+        .main-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: #FFFFFF;
+            padding: 60px 80px;
+            box-shadow: 0px 0px 40px rgba(0, 0, 0, 0.08);
+        }
+
+        /* Typography */
+        h1, h2, h3, h4 {
+            line-height: 1.2;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .pre-headline {
+            font-size: 28px;
+            font-weight: 700;
+            color: #000000;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .main-headline {
+            font-size: 56px;
+            font-weight: 900;
+            color: #BB0A0A;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        .main-headline span {
+            color: #000000;
+        }
+
+        .sub-headline {
+            font-size: 36px;
+            font-weight: 700;
+            color: #0056b3; /* A strong blue for contrast if needed, or stick to black/red */
+            color: #000000;
+        }
+
+        p {
+            margin-bottom: 30px;
+        }
+
+        .text-red {
+            color: #BB0A0A;
+            font-weight: 700;
+        }
+
+        .text-highlight {
+            background-color: #FFFF00;
+            padding: 2px 5px;
+            font-weight: 700;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .bold {
+            font-weight: 700;
+        }
+
+        /* Lists */
+        .check-list {
+            list-style: none;
+            margin: 40px auto;
+            max-width: 800px;
+        }
+
+        .check-list li {
+            position: relative;
+            padding-left: 45px;
+            margin-bottom: 20px;
+            font-size: 26px;
+            line-height: 1.4;
+        }
+
+        .check-list li::before {
+            content: '✔';
+            position: absolute;
+            left: 0;
+            top: 0;
+            color: #BB0A0A;
+            font-weight: 900;
+            font-size: 28px;
+        }
+
+        .x-list {
+            list-style: none;
+            margin: 40px auto;
+            max-width: 800px;
+        }
+
+        .x-list li {
+            position: relative;
+            padding-left: 45px;
+            margin-bottom: 20px;
+            font-size: 26px;
+            line-height: 1.4;
+        }
+
+        .x-list li::before {
+            content: '❌';
+            position: absolute;
+            left: 0;
+            top: 0;
+            font-weight: 900;
+            font-size: 24px;
+        }
+
+        /* Image Placeholders */
+        .image-placeholder {
+            background-color: #F1F1F1;
+            border: 3px dashed #BBBBBB;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #666666;
+            font-size: 20px;
+            font-weight: 700;
+            margin: 40px auto;
+            max-width: 1000px;
+            height: 400px;
+            width: 100%;
+        }
+
+        /* Sections */
+        .section-box {
+            background-color: #FDFDFD;
+            border: 2px solid #EEEEEE;
+            padding: 40px;
+            margin: 50px 0;
+            border-radius: 8px;
+        }
+        
+        .glow-box {
+            box-shadow: 0px 0px 25px rgba(135, 206, 250, 0.6);
+            border: 2px solid #87CEFA;
+            padding: 40px;
+            margin: 50px 0;
+            border-radius: 10px;
+            background-color: #FFFFFF;
+        }
+
+        .prompt-code {
+            background-color: #EFEFEF;
+            border-left: 6px solid #BB0A0A;
+            padding: 25px;
+            font-family: monospace;
+            font-size: 20px;
+            color: #111;
+            margin: 30px 0;
+            word-break: break-all;
+        }
+
+        /* Button */
+        .btn-container {
+            text-align: center;
+            margin: 60px 0;
+        }
+
+        .btn {
+            display: inline-block;
+            background: linear-gradient(to bottom, #FFE800, #FFB300);
+            color: #000000;
+            font-size: 36px;
+            font-weight: 900;
+            text-decoration: none;
+            padding: 20px 60px;
+            border-radius: 10px;
+            border: 2px solid #CC8800;
+            box-shadow: 0px 8px 0px #CC8800, 0px 15px 20px rgba(0,0,0,0.2);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.1s;
+        }
+
+        .btn:active {
+            transform: translateY(8px);
+            box-shadow: 0px 0px 0px #CC8800, 0px 5px 10px rgba(0,0,0,0.2);
+        }
+
+        .guarantee-text {
+            text-align: center;
+            font-size: 18px;
+            color: #666;
+            margin-top: 15px;
+        }
+
+        .signature {
+            font-size: 32px;
+            font-weight: 900;
+            color: #000;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 800px) {
+            .main-container { padding: 30px 20px; }
+            .main-headline { font-size: 40px; }
+            .pre-headline { font-size: 22px; }
+            body { font-size: 20px; }
+            .check-list li { font-size: 20px; }
+            .btn { font-size: 24px; padding: 15px 30px; }
+            .image-placeholder { height: 250px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-container">
+
+        <!-- Header Section -->
+        <div class="pre-headline" style="text-transform: uppercase; letter-spacing: 1px;">
+            URGENT: This Is The "Underrated" Goldmine That Most AI Creators Are Completely Ignoring... A New Unique Category Ready To Explode!
+        </div>
+
+        <h1 class="main-headline">
+            The Secret <span style="color:#000;">"Bold & Easy"</span> Vault For Dominating This Massive, Underrated Category! <br><span style="font-size: 0.8em; display: block; margin-top: 10px; color: #333;">Create Flawless Chibi Coloring Books That Explode In Sales!</span>
+        </h1>
+
+        <img src="https://raw.githubusercontent.com/maitriukawala-sketch/CHIBI/main/cover.png" alt="Product Cover" style="max-width: 100%; height: auto; border-radius: 10px; margin: 40px auto; display: block; box-shadow: 0px 10px 30px rgba(0,0,0,0.15);">
+
+        <div class="glow-box" style="margin-top: 20px; padding: 40px 60px; text-align: center; border-color: #FFB300;">
+            <p class="text-red bold" style="font-size: 36px; margin-bottom: 20px; text-transform: uppercase;">⚠️ This Is Very Underrated & Highly Profitable</p>
+            <p style="font-size: 26px; line-height: 1.5; margin-bottom: 0;">Parents are desperately searching for cute, clean, and engaging Chibi coloring books. It is a <strong>brand new, unique category that is starting to explode across KDP and Etsy.</strong> But while everyone else is struggling with messy, unusable AI art... <strong>You'll be holding the keys to the kingdom.</strong></p>
+        </div>
+
+        <p><strong>Hi, I’m Maitri 👋</strong></p>
+        
+        <p>I’m a software engineer who started exploring AI tools to create perfect Chibi coloring books.</p>
+        
+        <p>At first, I thought it would be easy…</p>
+        
+        <p>But I kept running into the same problem again and again:</p>
+
+        <ul class="x-list">
+            <li>Lines were <strong>too thin</strong> or broken.</li>
+            <li>Images had messy, <strong>unwanted shading.</strong></li>
+            <li>Designs were <strong>way too detailed</strong> for kids to actually color.</li>
+        </ul>
+
+        <p>Honestly… most of the results were completely <strong>not usable</strong>.</p>
+
+        <p>That’s when I realized something incredibly important...</p>
+
+        <h2 class="sub-headline text-center text-red" style="font-size: 42px; margin: 50px 0;">
+            👉 AI Doesn’t Fail — The PROMPTS Do.
+        </h2>
+        
+        <img src="https://raw.githubusercontent.com/maitriukawala-sketch/CHIBI/main/1.png" alt="Clean Outline Example" style="max-width: 100%; height: auto; border: 2px solid #EEE; border-radius: 10px; margin: 40px auto; display: block;">
+
+        <p>So I spent months testing, refining, and rebuilding prompts specifically tailored for <strong>Chibi coloring books</strong>.</p>
+        
+        <p>I created a system that forces the AI to stop overcomplicating everything and start generating art that is actually printable, colorable, and ready to sell.</p>
+
+        <p>And that’s exactly how this system was created.</p>
+
+        <!-- What this is Section -->
+        <h2 class="sub-headline text-center" style="margin-top: 60px;">
+            🎯 What This Is <span class="text-red">(And What It’s Not)</span>
+        </h2>
+
+        <p>This is <span class="text-red bold">NOT</span> just a random list of prompts.</p>
+        
+        <p>This is a <strong>structured system</strong> designed to help you generate exactly what you need:</p>
+
+        <div class="glow-box">
+            <h3 class="text-center" style="font-size: 32px; color: #BB0A0A;">The "Bold & Easy" Guarantee</h3>
+            <ul class="check-list">
+                <li><strong>Clean outlines</strong> with zero artifacts</li>
+                <li><strong>Thick, marker-friendly lines</strong> that don't bleed</li>
+                <li><strong>Simple, kid-appropriate designs</strong></li>
+                <li><strong>100% Print-ready</strong> coloring pages</li>
+            </ul>
+        </div>
+        
+        <img src="https://raw.githubusercontent.com/maitriukawala-sketch/CHIBI/main/2.png" alt="High Quality Outline Example" style="max-width: 100%; height: auto; border: 2px solid #EEE; border-radius: 10px; margin: 40px auto; display: block;">
+
+        <h2 class="sub-headline text-center text-red" style="margin-top: 60px;">
+            🧠 The Core Idea: "Bold & Easy"
+        </h2>
+
+        <p>Kids don’t need complex art.</p>
+
+        <p>They need clear shapes. Big spaces to color. Smooth lines.</p>
+
+        <p>This system forces AI to generate <strong>exactly that</strong>. No more guessing. No more wasted fast-hours on Midjourney.</p>
+
+        <!-- Why This Style is a Goldmine -->
+        <h2 class="main-headline text-center" style="font-size: 46px; margin-top: 80px;">
+            Why The "Bold & Easy" Chibi Style is an <span class="text-red">Absolute Goldmine</span>
+        </h2>
+        
+        <p class="text-center" style="font-size: 26px; max-width: 800px; margin: 0 auto 50px; background: rgba(255, 232, 0, 0.1); padding: 30px; border-radius: 15px;">
+            <span style="display: block; font-weight: 900; color: #BB0A0A; margin-bottom: 15px; font-size: 32px;">DON'T MISS THE BOAT!</span>
+            <em>Pay close attention: This specific style is <strong>massively underrated</strong> right now.</em> It is a <strong>brand new, unique category that is about to explode.</strong> Cute, chunky, and cozy Chibi coloring books hit a perfect psychological sweet spot. While everyone else is fighting over the overcrowded "intricate mandala" space, this simpler, warmer Chibi style stands out and attracts buyers with <strong>stronger emotional motivation</strong> and <strong>higher repeat-purchase behavior.</strong>
+        </p>
+
+        <div class="section-box" style="background-color: #FFFFFF; border: 2px solid #EFEFEF; box-shadow: 0px 5px 15px rgba(0,0,0,0.03);">
+            <ul style="list-style: none; padding: 0;">
+                <li style="margin-bottom: 25px;">
+                    <strong style="color: #BB0A0A; font-size: 28px;">🔥 Instant Gratification & High Completion</strong><br>
+                    <span style="font-size: 22px; color: #444;">Kids love the satisfaction of actually finishing a page. It delivers instant confidence and joy, which turns parents into repeat buyers of your coloring book series.</span>
+                </li>
+                <li style="margin-bottom: 25px;">
+                    <strong style="color: #BB0A0A; font-size: 28px;">🧘‍♂️ Perfect for Quiet & Calm Time</strong><br>
+                    <span style="font-size: 22px; color: #444;">No tiny microscopic details and no overwhelming patterns that frustrate young children. Just gentle, thick-lined perfectly spaced scenes that keep kids happily engaged during quiet time.</span>
+                </li>
+                <li style="margin-bottom: 25px;">
+                    <strong style="color: #BB0A0A; font-size: 28px;">🖨️ Prints Flawlessly Every Single Time</strong><br>
+                    <span style="font-size: 22px; color: #444;">Because the outlines are strictly "medium-bold", these pages reproduce perfectly on Amazon KDP, Etsy printables, and cheap home printers without muddying or detail loss.</span>
+                </li>
+                <li style="margin-bottom: 25px;">
+                    <strong style="color: #BB0A0A; font-size: 28px;">🖍️ Builds Confidence & Fine Motor Skills</strong><br>
+                    <span style="font-size: 22px; color: #444;">Large, clear shapes are exactly what children need. They are highly sought after by parents who want to help kids practice staying inside the lines without the frustration of complex, tiny art.</span>
+                </li>
+                <li style="margin-bottom: 25px;">
+                    <strong style="color: #BB0A0A; font-size: 28px;">📚 The Ultimate "Collector" Niche</strong><br>
+                    <span style="font-size: 22px; color: #444;">Buyers fall in love with these cute characters. It's incredibly easy to build themed series, seasonal bundles, and sequels (like Halloween Chibis or Cooking Chibis) that your fans will automatically buy.</span>
+                </li>
+                <li style="margin-bottom: 0;">
+                    <strong style="color: #BB0A0A; font-size: 28px;">💎 Underrated Market Ready to Explode</strong><br>
+                    <span style="font-size: 22px; color: #444;">The intricate coloring market is completely saturated and bursting at the seams. But the "cozy-simple" chibi aesthetic is a completely unique category that most creators haven't discovered yet. Early movers have a massive, unfair advantage everywhere from KDP to Etsy before this trend goes completely mainstream!</span>
+                </li>
+            </ul>
+        </div>
+
+        <!-- Two image examples relocated here to show cute chibis -->
+        <div style="display: flex; gap: 20px; justify-content: center; margin: 40px 0;">
+            <img src="https://raw.githubusercontent.com/maitriukawala-sketch/CHIBI/main/3.png" alt="Chibi Illustration 1" style="width: 48%; border-radius: 10px; border: 2px solid #EEE; box-shadow: 0px 5px 15px rgba(0,0,0,0.05);">
+            <img src="https://raw.githubusercontent.com/maitriukawala-sketch/CHIBI/main/4.png" alt="Chibi Illustration 2" style="width: 48%; border-radius: 10px; border: 2px solid #EEE; box-shadow: 0px 5px 15px rgba(0,0,0,0.05);">
+        </div>
+
+        <!-- Master Prompt Section -->
+        <div class="section-box" style="border-color: #BB0A0A; text-align: center;">
+            <h2 class="text-center" style="font-size: 38px;">🛠️ Want to Try The Prompts Yourself?</h2>
+            <p>I am so confident in these Chibi prompts that I want you to <strong>copy and paste these right into Midjourney right now</strong>. Experience how cleanly they turn out compared to normal prompts!</p>
+
+            <div style="background-color: #FFFFFF; border: 2px solid #EFEFEF; padding: 25px; border-radius: 8px; margin-top: 30px; text-align: left;">
+                <p style="font-weight: 800; font-size: 24px; color: #111;">Try This: The Cozy Campfire Bunny</p>
+                <div class="prompt-code" style="border-left-color: #0056b3; font-size: 18px; margin-top: 15px;">
+                    A chibi bunny roasting a single giant marshmallow and a round bear cub playing a small wooden guitar, sitting by a cozy campfire with large floating sparks, surrounded by three tall pine trees and giant fireflies under a sky with a smiling crescent moon. chibi style, kawaii aesthetic, clean medium-bold black outlines, smooth rounded lines, simple large shapes, big expressive eyes, playful composition, centered subject, lots of white space, solid white background, simple line art, 2D vector style, kids coloring book illustration, fun and friendly, no shading, no gradients --ar 8.5:11 --no gray, shadows, textures, add Border.
+                </div>
+            </div>
+
+            <div style="background-color: #FFFFFF; border: 2px solid #EFEFEF; padding: 25px; border-radius: 8px; margin-top: 25px; text-align: left;">
+                <p style="font-weight: 800; font-size: 24px; color: #111;">Try This: The Forest Hedgehog</p>
+                <div class="prompt-code" style="border-left-color: #28a745; font-size: 18px; margin-top: 15px;">
+                    A round hedgehog wearing a tiny backpack filled with berries, walking past a giant red apple tree with three fallen apples on the grass, accompanied by a slow snail carrying a single grape and a butterfly with heart-shaped wings.chibi style, kawaii aesthetic, clean medium-bold black outlines, smooth rounded lines, simple large shapes, big expressive eyes, playful composition, centered subject, lots of white space, solid white background, simple line art, 2D vector style, kids coloring book illustration, fun and friendly, no shading, no gradients --ar 8.5:11 --no gray, shadows, textures, add Border.
+                </div>
+            </div>
+            
+            <p style="font-weight: bold; color: #BB0A0A; margin-top: 30px; font-size: 26px;">Imagine having over 300+ exact variations of these ready to go.</p>
+        </div>
+
+        <!-- What You Get -->
+        <h2 class="sub-headline text-center main-headline" style="font-size: 48px; margin-top: 80px;">
+            Here Is Exactly How You'll Dominate This <span class="text-red">Underrated Niche</span>:
+        </h2>
+
+        <ul class="check-list">
+            <li><span class="text-red">The Master Formula:</span> The Technical "Super Prompt" for generating flawless Bold Lines.</li>
+            <li><span class="text-red">The Chibi Vault (300+ Prompts):</span> A massive collection organized by highly profitable niches.
+                <ul style="list-style: none; margin-top: 20px; padding-left: 0; font-size: 24px; color: #333333;">
+                    <li style="padding-left: 35px; margin-bottom: 10px;">👉 <strong style="color: #000;">Section A:</strong> Forest & Farm Animals</li>
+                    <li style="padding-left: 35px; margin-bottom: 10px;">👉 <strong style="color: #000;">Section B:</strong> Tiny Heroes & Careers</li>
+                    <li style="padding-left: 35px; margin-bottom: 10px;">👉 <strong style="color: #000;">Section C:</strong> Dino-Mite Adventures</li>
+                    <li style="padding-left: 35px; margin-bottom: 10px;">👉 <strong style="color: #000;">Section D:</strong> Sweet Treats & Food Friends</li>
+                    <li style="padding-left: 35px; margin-bottom: 10px;">👉 <strong style="color: #000;">Section E:</strong> Magical & Cosmic Chibis</li>
+                </ul>
+            </li>
+            <li><span class="text-red">The Sora Motion Guide:</span> Advanced strategies for bringing your Chibis to life with Video.</li>
+            <li><span class="text-red">The KDP Blueprint:</span> Our complete guide to Titles, Descriptions, and Keywords to dominate Amazon.</li>
+            <li><span class="text-red">Expert Tips & Pro Tricks:</span> Crucial techniques for fixing AI errors and scaling your art quickly.</li>
+        </ul>
+
+        <!-- Bonuses -->
+        <div class="glow-box" style="background-color: #FFFAEC; border-color: #FFC107;">
+            <h2 class="text-center main-headline" style="font-size: 42px; margin-bottom: 20px;">🎁 Huge Fast-Action Bonuses</h2>
+            
+            <p><strong><span class="text-red">Bonus 1:</span> 50 Done-For-You Coloring Pages</strong><br>Ready-made, commercial-use pages you can use for inspiration or direct publishing right away.</p>
+            
+            <p><strong><span class="text-red">Bonus 2:</span> 20 Chibi Cover Prompts</strong><br>Designed specifically to help you create clean, eye-catching, simple covers that fit your Chibi interiors perfectly.</p>
+
+            <p><strong><span class="text-red">Bonus 3:</span> 10 Proven Coloring Book Niches</strong><br>Don't know where to start? Use these 10 highly-profitable niche ideas that are actively selling on marketplaces right now.</p>
+        </div>
+
+        <h2 class="sub-headline text-center" style="margin-top: 60px;">
+            🤝 Who This Is For (And Why You Need To Act Now)
+        </h2>
+
+        <ul class="check-list">
+            <li>You want to dominate an <strong>underrated, unique category that's ready to explode</strong> before your competitors even know it exists.</li>
+            <li>You want to build a long-term asset in a massive, under-served niche.</li>
+            <li>You’re tired of frustrating, messy, unusable AI results.</li>
+            <li>You want simple, printable outputs that customers actually love and review.</li>
+            <li>You prefer a <strong>clear, proven system</strong> instead of constantly guessing.</li>
+        </ul>
+
+        <div class="section-box" style="background-color: #FFF0F0; border-color: #FFCCCC;">
+            <h2 class="text-center" style="color: #BB0A0A;">🚫 Who This Is NOT For</h2>
+            <ul class="x-list">
+                <li>If you expect instant success or riches without putting in the effort to compile your books.</li>
+                <li>If your goal is to generate extremely intricate, overly complex designs for adult coloring books.</li>
+                <li>If you are not willing to test, adjust, and improve your own outputs.</li>
+            </ul>
+        </div>
+
+        <img src="https://raw.githubusercontent.com/maitriukawala-sketch/CHIBI/main/cover.png" alt="Final Product Showcase" style="max-width: 100%; height: auto; border-radius: 10px; margin: 50px auto; display: block; box-shadow: 0px 15px 40px rgba(0,0,0,0.2);">
+
+        <!-- 7-Day Guarantee -->
+        <div class="glow-box" style="background-color: #F0FFF4; border-color: #28a745; text-align: center; padding: 50px;">
+            <h2 class="text-center" style="font-size: 40px; color: #28a745; margin-bottom: 20px;">🛡️ 100% Risk-Free 7-Day Guarantee</h2>
+            <p style="font-size: 24px; color: #333333; margin-bottom: 0;">I am completely confident in this prompt vault. If you use these prompts and they don't generate the clean, bold-lined, print-ready Chibi illustrations I've promised, just send me an email within 7 days. I will immediately issue a full, no-questions-asked refund. Your satisfaction is completely guaranteed.</p>
+        </div>
+
+        <!-- FAQ Section -->
+        <h2 class="main-headline text-center" style="font-size: 46px; margin-top: 80px;">Frequently Asked Questions</h2>
+        
+        <div class="section-box" style="margin-bottom: 60px;">
+            <p><strong style="color: #BB0A0A; font-size: 28px;">Q: Do I need to know how to draw?</strong><br>
+            A: Not at all! The AI and the prompts do 100% of the work. You just copy, paste, and watch the perfect Chibi characters generate.</p>
+            
+            <p style="margin-top: 30px;"><strong style="color: #BB0A0A; font-size: 28px;">Q: What software do I need to use this?</strong><br>
+            A: You will need access to an AI art generator (like Midjourney, which these prompts are highly optimized for) and a simple tool like Canva to compile your finished images.</p>
+            
+            <p style="margin-top: 30px;"><strong style="color: #BB0A0A; font-size: 28px;">Q: Can I really sell the coloring books I make?</strong><br>
+            A: Yes! You have full commercial rights to the artwork you generate using these prompts. They are perfect for Amazon KDP, Etsy, or your own printable store.</p>
+            
+            <p style="margin-top: 30px; margin-bottom: 0;"><strong style="color: #BB0A0A; font-size: 28px;">Q: Are these designs age-appropriate for kids?</strong><br>
+            A: Absolutely. The entire "Bold & Easy" framework is specifically engineered to keep the AI from adding adult themes, complex shading, or scary elements.</p>
+        </div>
+
+        <h2 class="main-headline text-center" style="font-size: 50px; margin-top: 60px;">
+            Ready to Skip The Frustration?
+        </h2>
+
+        <p class="text-center" style="font-size: 28px;">
+            Instead of wasting hours testing random words and blowing through your AI credits...
+        </p>
+
+        <p class="text-center bold text-red" style="font-size: 32px;">
+            Start with something that ACTUALLY WORKS.
+        </p>
+        
+        <p class="text-center bold" style="font-size: 32px; margin-bottom: 0; color: #666; text-decoration: line-through;">
+            Regular Price: $47
+        </p>
+        <p class="text-center bold" style="font-size: 72px; margin: 10px 0 40px; line-height: 1;">
+            Early-Bird Price: <span class="text-red">$13</span>
+        </p>
+
+        <div class="btn-container">
+            <a href="#buy_link" class="btn">Get Instant Access Now!</a>
+            <p class="guarantee-text">✔ Secure Checkout • 7-Day Money-Back Guarantee • Instant Digital Access</p>
+        </div>
+
+        <p class="text-center" style="margin-top: 40px;">
+            Start creating clean, kid-friendly coloring pages today. No confusion. No guesswork. Just a system that works.
+        </p>
+
+        <hr style="margin: 60px 0; border: 1px solid #DDDDDD;">
+
+        <h3 class="text-red">Final Note:</h3>
+        <p>I built this because I personally struggled with bad AI outputs for weeks. If you’ve faced the exact same frustrating issue, getting this vault will save you an incredible amount of time.</p>
+
+        <p class="signature">– Maitri</p>
+
+    </div>
+
+    <!-- Footer Area -->
+    <div style="text-align: center; padding: 40px 20px; font-size: 16px; color: #888888; background-color: #F8F9FA;">
+        <a href="https://www.nextwiseai.com/privacy" style="color: #888888; margin: 0 15px; text-decoration: none;" target="_blank">Privacy Policy</a> | 
+        <a href="https://www.nextwiseai.com/disclaimer" style="color: #888888; margin: 0 15px; text-decoration: none;" target="_blank">Disclaimer</a> | 
+        <a href="https://www.nextwiseai.com/support" style="color: #888888; margin: 0 15px; text-decoration: none;" target="_blank">Support</a>
+        <p style="margin-top: 15px;">&copy; 2024 NextWiseAI. All Rights Reserved.</p>
+    </div>
+
+</body>
+</html>
